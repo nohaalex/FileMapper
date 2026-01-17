@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FileMapper")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+504d88a07ec43473d20a4116e40fe7fd65b13832")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bfa28ff959d9d0a1b5683e1601b59f8e3f75c392")]
 [assembly: System.Reflection.AssemblyProductAttribute("FileMapper")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FileMapper")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
